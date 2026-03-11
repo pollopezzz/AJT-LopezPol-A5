@@ -1,0 +1,23 @@
+Exercici 1. 4.5/5
+La classe Playlist hauria d'admetre una llista de cançons com input (a la funció __init__()).
+
+La durada total de la llista està mal calculada. No pots sumar el total de les cançons expressada en minuts (per exemple: 3.30) directament. 
+  
+Has de tenir en compte que , en minuts:
+
+3.20 + 3.50 = 7:10
+
+No pots fer : 3.20 + 3.50 = 6.70
+
+Exercici 2. 5/5
+
+Pregunta: què fa:
+
+    def esta_viu(self):
+       
+        return self.vida > 0 ----> Aquesta línia de codi?
+
+Nota: 9.5/10.
+Penalització: 5 punts
+
+Nota definitiva: 4.5/10
